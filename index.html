@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - Copycat crime
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">A copycat crime describes a criminal action where someone imitates another offense that has previously received public attention.</div>
+  <div class="vi">(Tội phạm bắt chước là hành vi phạm tội khi một người mô phỏng lại một vụ việc đã từng thu hút sự chú ý của công chúng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The phrase “monkey see, monkey do” perfectly captures how these offenders replicate what they have witnessed through various channels.</div>
+  <div class="vi">(Cụm từ “thấy người khác làm thì làm theo” diễn tả chính xác cách những kẻ phạm tội này sao chép điều chúng đã chứng kiến qua nhiều kênh khác nhau.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The original wrongdoing usually gains extensive media coverage through television, newspapers, or social platforms, which then inspires vulnerable individuals to commit similar acts.</div>
+  <div class="vi">(Hành vi phạm tội ban đầu thường được truyền thông đưa tin rộng rãi qua truyền hình, báo chí hoặc mạng xã hội, từ đó khiến những cá nhân dễ bị tác động thực hiện các hành vi tương tự.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This phenomenon demonstrates the powerful connection between media exposure and criminal behavior in modern society.</div>
+  <div class="vi">(Hiện tượng này cho thấy mối liên hệ mạnh mẽ giữa việc tiếp xúc với truyền thông và hành vi phạm tội trong xã hội hiện đại.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Research indicates that media presentation significantly shapes copycat conduct.</div>
+  <div class="vi">(Nghiên cứu cho thấy cách truyền thông đưa tin có ảnh hưởng lớn đến hành vi phạm tội bắt chước.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The way the media reports crimes significantly influences how people perceive criminal behavior.</div>
+  <div class="vi">(Cách truyền thông đưa tin về tội phạm ảnh hưởng mạnh mẽ đến cách con người nhìn nhận hành vi phạm tội.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">When crimes are reported with dramatic details and sensational language, they unintentionally provide susceptible people with ideas or feelings of connection to the initial offender.</div>
+  <div class="vi">(Khi các vụ án được đưa tin với chi tiết kịch tính và ngôn ngữ giật gân, chúng vô tình cung cấp ý tưởng hoặc tạo cảm giác đồng cảm với kẻ phạm tội ban đầu cho những người dễ bị ảnh hưởng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">High-profile violent incidents like mass shootings or serial killings particularly tend to encourage imitation, though lesser crimes can also be duplicated.</div>
+  <div class="vi">(Những vụ bạo lực nổi tiếng như xả súng hàng loạt hoặc giết người hàng loạt đặc biệt dễ kích thích hành vi bắt chước, dù các tội phạm nhỏ hơn cũng có thể bị sao chép.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The intensity of reporting, combined with graphic descriptions, amplifies the risk of copycat incidents occurring within communities.</div>
+  <div class="vi">(Mức độ đưa tin dày đặc cùng với các mô tả chi tiết gây sốc làm gia tăng nguy cơ xuất hiện các vụ phạm tội bắt chước trong cộng đồng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Multiple circumstances determine whether someone will commit a copycat offense.</div>
+  <div class="vi">(Nhiều yếu tố quyết định liệu một người có thực hiện hành vi phạm tội bắt chước hay không.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The amount of media attention received, personal similarities between offenders, and the psychological condition of the individual all contribute significantly.</div>
+  <div class="vi">(Mức độ chú ý từ truyền thông, sự tương đồng giữa các đối tượng phạm tội và trạng thái tâm lý của cá nhân đều góp phần quan trọng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Additionally, easy access to information through digital platforms increases opportunities for potential criminals to learn details about previous cases.</div>
+  <div class="vi">(Ngoài ra, việc dễ dàng tiếp cận thông tin qua các nền tảng số làm tăng cơ hội để những kẻ có ý định phạm tội tìm hiểu chi tiết về các vụ án trước đó.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Understanding these factors helps authorities and journalists recognize their responsibility in preventing such occurrences from spreading throughout society.</div>
+  <div class="vi">(Việc hiểu rõ những yếu tố này giúp chính quyền và nhà báo nhận thức được trách nhiệm của họ trong việc ngăn chặn hiện tượng này lan rộng trong xã hội.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">To address this serious concern, specialists recommend implementing more conscientious and measured media reporting practices.</div>
+  <div class="vi">(Để giải quyết vấn đề nghiêm trọng này, các chuyên gia khuyến nghị áp dụng cách đưa tin cẩn trọng và chừng mực hơn.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">News organizations should avoid sensational coverage that glorifies criminal behavior or provides step-by-step instructions.</div>
+  <div class="vi">(Các cơ quan báo chí nên tránh đưa tin giật gân nhằm tôn vinh hành vi phạm tội hoặc cung cấp hướng dẫn chi tiết từng bước.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">By reducing unnecessary details and avoiding dramatic storytelling, media outlets can substantially decrease copycat crime rates.</div>
+  <div class="vi">(Bằng cách giảm bớt các chi tiết không cần thiết và tránh kể chuyện theo hướng kịch tính hóa, truyền thông có thể giảm đáng kể tỷ lệ tội phạm bắt chước.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This balanced approach protects public safety while maintaining journalistic integrity and social responsibility in reporting significant events to audiences worldwide.</div>
+  <div class="vi">(Cách tiếp cận cân bằng này vừa bảo vệ an toàn công cộng vừa duy trì tính chính trực báo chí và trách nhiệm xã hội trong việc đưa tin các sự kiện quan trọng đến khán giả trên toàn thế giới.)</div>
+</div>
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
